@@ -1,0 +1,6 @@
+@AdminYserApi_HostAddress = http://localhost:5263
+
+GET {{AdminYserApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
