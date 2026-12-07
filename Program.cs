@@ -23,7 +23,7 @@
 var builder = WebApplication.CreateBuilder(args);
 
 // Register Controllers
-builder.Services.AddControllers();
+builder.Services.AddControllers(); 
 
 // Swagger configuration
 builder.Services.AddEndpointsApiExplorer();
